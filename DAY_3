@@ -1,1 +1,181 @@
+1. CHECK GIVEN TIME IS VALID OR INVALID
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);                                        O/P:
+       int h = sc.nextInt();                                                          0
+       int m = sc.nextInt();                                                          0
+       int s = sc.nextInt();                                                          0
+       if((h>=0&&h<=23)&&(m>=0&&m<=59)&&(s>=0&&s<=59))                                VALID
+       System.out.println("VALID");
+       else
+       System.out.println("INVALID");
+    }
+}
+
+2. CHOOSE A DEPT USING SWITCH CASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int h = sc.nextInt();
+       switch(h)
+       {
+           case 1:
+               System.out.println("CSE");
+               break;                                                               O/P:
+           case 2:                                                                     4
+               System.out.println("EEE");                                              CS
+               break;
+           case 3:
+               System.out.println("CSBS");
+               break;
+           case 4:
+               System.out.println("CS");
+               break;
+           case 5:
+                System.out.println("CS");
+                break;
+           case 6:
+                System.out.println("AIML");
+                break;
+           default:
+                System.out.println("INVALID INPUT");
+       }
+    }
+}
+
+3. MINI CALCULATOR
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+       int b = sc.nextInt();
+       char ch = sc.next().charAt(0);
+       switch(ch)
+       {
+           case '+':
+               System.out.println(a+b);
+               break;                                    
+           case '-':                                                                  O/P:
+               System.out.println(a-b);                                                  10 
+               break;                                                                    2
+           case '*':                                                                     *
+               System.out.println(a*b);                                                  20
+               break;
+           case '/':
+               System.out.println(a/b);
+               break;
+           case '%':
+                System.out.println(a%b);
+                break;
+           default:
+                System.out.println("INVALID INPUT");
+       }
+    }
+}
+
+4. GETTING STARTING AND ENDING RANGE FROM USERS AND DISPLAY IT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {                                          O/P:
+       Scanner sc = new Scanner(System.in);                                                2   
+       int a = sc.nextInt();                                                               5
+       int b = sc.nextInt();                                                               2 3 4
+       for( int i=a;i<=b;i++)
+       System.out.print(i+" ");
+       
+    }
+}
+
+5. FACTORS OF 6
+import java.util.*;
+class Main{
+    public static void main (String[] args) {                                           O/P:
+       for( int i=1;i<=60;i++)                                                              6 12 18 24 30 36 42 48 54 60 
+       if(i%6==0)
+       System.out.print(i +" ");
+       
+    }
+}
+
+6. FACTORS OF A NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();                                                             O/P:
+       int f=1;                                                                             5
+       for(int i=1;i<=a;i++)                                                                120
+        f=f*i;
+        System.out.println(f);
+    }
+}
+
+7.PRINT THE MULTIPLICATION OF A NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);                                              O/P:
+       int a = sc.nextInt();                                                                10 2
+       int n = sc.nextInt();                                                                1x2=2 2x2=4 3x2=6 4x2=8 5x2=10 6x2=12 7x2=14 8x2=16 9x2=18 10x2=20
+       for(int i=1;i<=a;i++)
+       System.out.print(i+"x"+n+"="+ (i*n) + " ");
+    }  
+}
+
+ 7.1 ALTERNATE WITHOUT USING *
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+       int n = sc.nextInt();                                     
+       int T=0;                                                                           (same as 7th)
+       int i;
+       for( i=1;i<=a;i++){
+         T =T+n;
+       System.out.print(i+"x"+n+"="+ (T) + " ");
+       }
+    }  
+}
+
+8. COUNT NUMBER OF DIGITS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();                                                         O/P:
+       int count =0;                                                                   123654789
+       while(a!=0){                                                                    9
+           a=a/10;
+           count++;
+      }
+       System.out.print(count);
+       
+    }  
+}
+
+9. SUM THE GIVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       int a = sc.nextInt();
+      int sum = 0;                                                                    O/P:
+      int s;                                                                             5454545
+      while(a!=0){                                                                       32
+          s=a%10;
+         sum = sum+s;
+         a=a/10;
+      }
+      System.out.println(sum);
+    }  
+}
+
+
+
+
 
