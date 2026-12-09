@@ -175,7 +175,43 @@ class Main{
     }  
 }
 
+8. REVERSING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int rev=0;
+        int n;                                                                          O/P:
+        while(a!=0){                                                                       123456
+            n=a%10;                                                                        654321
+            rev=(rev*10)+n;
+            a=a/10;
+        }
+        System.out.print(rev);
+    }
+    
+}
 
-
-
+9. OCCURANCE OF A SPECIFIC DIGIT
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int o = 0;
+        int s = sc.nextInt();
+        int d;                                                                           O/P:
+        while(a!=0){                                                                         54444442568
+            d=a%10;                                                                          4
+            if(d==s)                                                                         6
+            o++;
+            a=a/10;
+            
+        
+        }
+        System.out.println(o);
+    }
+    
+}
 
