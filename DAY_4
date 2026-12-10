@@ -15,7 +15,7 @@ class Main {
 		System.out.println(c);
 	}
 }
-
+______________________________________________________________________________________________________
 2. CHECK GIVEN IS PRIME
 import java.util.*;
 class Main {
@@ -36,3 +36,39 @@ class Main {
 	
 	
 }
+______________________________________________________________________________________________________
+3.PRINT THE PRIME NUMBER INA GIVEN RANGE
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int s = sc.nextInt();
+		int e = sc.nextInt();
+		for(int j=s; j<=e; j++) {                                                   
+			int c=0;
+			for(int i=2; i<=j/2; i++) {
+				if(j%i==0)
+					c=c+1;
+			}
+			if(c==0)
+				System.out.println(j+" is a prime number");
+			else
+				System.out.println(j+" is not a prime number ");
+		}
+	}
+}
+
+O/P:______
+10 20
+10 is not a prime number 
+11 is a prime number
+12 is not a prime number 
+13 is a prime number
+14 is not a prime number 
+15 is not a prime number 
+16 is not a prime number 
+17 is a prime number
+18 is not a prime number 
+19 is a prime number
+20 is not a prime number 
+_____________________________________________________________________________________________________
