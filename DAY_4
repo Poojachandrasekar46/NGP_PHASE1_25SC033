@@ -1,0 +1,38 @@
+1. COUNT THE NUMBER OF PRIME DIGIT
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);                               O/P:
+		int n = sc.nextInt();                                                 777744
+		int c=0;                                                               4
+		int d;
+		while(n!=0) {
+			d=n%10;
+			if((d==2)||(d==3)||(d==5)||(d==7))
+				c++;
+			n=n/10;	
+		}
+		System.out.println(c);
+	}
+}
+
+2. CHECK GIVEN IS PRIME
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c=0;                                                          O/P:
+		int d;                                                               89745
+		for(int i=2;i<=n/2;i++){                                             PRIME
+		    if(i%n==0)
+		    c=c+1;
+		}
+		if(c==0)
+		System.out.printf("PRIME");
+		else
+		System.out.print("NOT A PRIME");
+	}
+	
+	
+}
