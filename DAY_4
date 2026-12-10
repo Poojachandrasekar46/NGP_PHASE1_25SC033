@@ -72,3 +72,147 @@ O/P:______
 19 is a prime number
 20 is not a prime number 
 _____________________________________________________________________________________________________
+4. ARMSTRONG NUMBER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner (System.in);
+        int n=sc.nextInt();
+        int c=0,d,a;
+        int temp=n,sum=0;
+        while(n!=0){
+            d=n%10;
+            c++;
+            n=n/10;                                                                         O/P:
+        }                                                                                       153
+        a=temp;                                                                                 ARMSTRONG NUMBER
+        while(a!=0){
+            d=a%10;
+            sum=sum+(int)Math.pow(d,c);
+            a=a/10;
+        }
+        if(sum==temp)
+        System.out.println("Armstrong Number");
+        else
+        System.out.println("Not an Armstrong Number");
+        
+    }
+}
+_______________________________________________________________________________________________________
+5.COMBINATION OF BASE 2 and 1
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		for(int i=0; i<n; i++,System.out.println())
+		{
+			for(int j=0; j<=i-1; j++) 
+				System.out.print(" ");
+				for( int j=0; j<n; j++)
+					System.out.print("*");
+			
+
+		}
+
+	}
+}
+
+O/P:
+5
+*****
+ *****
+  *****
+   *****
+    *****
+_________________________________________________________________________________________________________
+6.COMBINATION OF BASE 3 AND 1
+import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		for(int i=0; i<n; i++,System.out.println())
+		{
+			for(int j=0; j<=n-i-1; j++) 
+				System.out.print(" ");
+				for( int j=0; j<n; j++)
+					System.out.print("*");
+			
+
+		}
+
+	}
+}
+
+O/P:
+5
+     *****
+    *****
+   *****
+  *****
+ *****
+__________________________________________________________________________________________________________
+7.import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		for(int i=0; i<n; i++,System.out.println())
+		{
+			for(int j=0; j<=i; j++)
+				System.out.print("*");
+			for( int j=0; j<n-i-1; j++)
+				System.out.print(" ");
+			for(int j=0; j<=i; j++)
+				System.out.print("*");
+
+
+		}
+
+	}
+}
+
+O/P:
+5
+*    *
+**   **
+***  ***
+**** ****
+**********
+_________________________________________________________________________________________________________
+8.import java.util.*;
+class Main {
+	public static void main (String[] args) {
+		Scanner sc=new Scanner (System.in);
+		int n=sc.nextInt();
+		for(int i=0; i<n; i++,System.out.println())
+		{
+			for(int j=0; j<=i-1; j++){
+				System.out.print("*");
+			}
+		}
+		for(int i=0; i<n; i++,System.out.println())
+		{
+		    	for(int j=0; j<n-i; j++){
+                     System.out.print("*");
+	
+		    	}
+		}    
+	}
+	
+}
+
+O/P:
+5
+
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+_____________________________________________________________________________________________________________
