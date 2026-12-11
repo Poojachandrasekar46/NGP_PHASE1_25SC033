@@ -1,0 +1,106 @@
+1. BOX SHAPE
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int r,c;
+        for(r=0;r<n;r++,System.out.println())
+        {
+            for(c=0;c<n;c++)
+            if((r==0)||(r==n-1)||(c==0)||(c==n-1))
+            System.out.print("*");
+            else
+            System.out.print(" ");
+            
+        }
+    }
+}
+
+O/P:
+3
+***
+* *
+***
+________________________________________________________________________________________________________
+2. CROSS SHAPE
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int r,c;
+        for(r=0;r<n;r++,System.out.println())
+        {
+            for(c=0;c<n;c++)
+            if((r==c)||(r+c==n-1))
+            System.out.print("*");
+            else
+            System.out.print(" ");
+        }
+    }
+}
+
+O/P:
+5
+*   *
+ * * 
+  *  
+ * * 
+*   *
+_________________________________________________________________________________________________________
+3. COMBINATION OF 1 AND 2
+import java.util.*;
+class Main {
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int r,c;
+        for(r=0;r<n;r++,System.out.println())
+        {
+            for(c=0;c<n;c++)
+            if((r==c)||(r+c==n-1)||(r==0)||(r==n-1)||(c==0)||(c==n-1))
+            System.out.print("*");
+            else
+            System.out.print(" ");
+        }
+    }
+}
+
+O/P:
+10
+**********
+**      **
+* *    * *
+*  *  *  *
+*   **   *
+*   **   *
+*  *  *  *
+* *    * *
+**      **
+**********
+_________________________________________________________________________________________________________
+4.import java.util.*;
+class Main {
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int r,c;
+        for(r=0;r<n;r++,System.out.println())
+        {
+            for(c=0;c<n;c++)
+            if((r+c)%2==0)
+            System.out.print("0");
+            else
+            System.out.print("1");
+        }
+    }
+}
+
+O/P:
+4
+0101
+1010
+0101
+1010
+_______________________________________________________________________________________________________
