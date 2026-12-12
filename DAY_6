@@ -1,0 +1,82 @@
+1. MISSING VALUES
+import java.util.*;
+class Main{
+    public static void main (String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n=sc.nextInt();
+        int arr[] = new int[n];
+        int sum=0;
+        int result;
+        for(int i=0;i<n-1;i++)
+        arr[i] = sc.nextInt();
+        for(int i=0;i<n;i++){
+        sum=sum+arr[i];
+        }
+          int ans=((n*(n+1))/2);
+        System.out.println("Sum :"+ sum);
+        System.out.println("Ans :"+ ans);
+        System.out.println("Missing Value :"+ (ans-sum));
+        }
+}
+
+O/P:
+5
+2 3 4 5
+Sum :14
+Ans :15
+Missing Value :1
+___________________________________________________________________________________________________
+2. PRINT SINGLE NUMBER
+class Solution {
+    public int singleNumber(int[] nums) {
+        int n = nums.length;
+    int ans=0;
+    for(int i=0;i<n;i++){
+    ans=ans^nums[i];
+    }
+    return ans;
+    }
+}
+
+O/P:
+5
+3 2 3 4 2
+4
+_____________________________________________________________________________________________________
+3. similar to fibonacci
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int n = nums.length;
+        for(int i=1;i<n;i++)
+        nums[i]=nums[i-1]+nums[i];
+        return nums;
+    }
+}
+
+O/P:
+[1,2,3,4]
+[1,3,6,10]
+_____________________________________________________________________________________________________
+4. BUY AND SOLD STOCK
+class Solution {
+    public int maxProfit(int[] prices) {
+        int n=prices.length;
+        int CP=Integer.MAX_VALUE;
+        int MP=0,P=0;
+        for(int i=0;i<n;i++){
+        if(prices[i]< CP)
+        CP = prices[i];
+        else
+        P = prices[i] - CP;
+        if(MP<P)
+        MP=P;
+        }
+        return MP;
+    }
+}
+
+O/P:
+[7,1,5,3,6,4]
+5
+____________________________________________________________________________________________________
+
