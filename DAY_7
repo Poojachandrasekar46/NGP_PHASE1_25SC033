@@ -5,7 +5,6 @@ class Main{
         Scanner sc = new Scanner(System.in);
         String s=sc.nextLine();
         System.out.println("The given string: "+s);
-        
     }
 }
 
@@ -95,8 +94,7 @@ class Main{
         
         else
         System.out.println(ch);
-        }
-        
+        }     
     }
 }
 
@@ -124,4 +122,95 @@ TOPIC
 CIPOT 
 _________________________________________________________________
 7.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+           arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        if(arr[i]==1)
+        System.out.print((char)(i));
+    }
+}
 
+O/P:
+BANANAS
+BS
+________________________________________________________________
+8. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+           arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        if(arr[i]>1)
+        System.out.print((char)(i));
+    }
+}
+
+O/P:
+BANANAS
+AN
+________________________________________________________________
+9.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int arr[]=new int[256];
+        for(char ch:s.toCharArray())
+        {
+           arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        if(arr[i]>0){
+        System.out.println((char)(i)+" "+arr[i]);
+        }
+    }
+}
+
+O/P:
+BANDWIDTH
+A 1
+B 1
+D 2
+H 1
+I 1
+N 1
+T 1
+W 1
+________________________________________________________________
+10. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String  rev="";
+        for(char ch:s.toCharArray())
+        {
+           rev=rev+ch;
+        }
+        if(s.equals(rev))
+        System.out.println("It is a palindrome");
+        else
+        System.out.println("It is not a palindrome");
+    }
+}
+
+O/P:
+RACECAR
+It is a palindrome
+_________________________________________________________________
