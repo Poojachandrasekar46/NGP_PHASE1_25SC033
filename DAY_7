@@ -237,3 +237,58 @@ O/P:
 OWL OF WISDOM
 MODSIW FO LOW
 __________________________________________________________________
+12.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s1=sc.nextLine();
+        String s2=sc.nextLine();
+        StringBuilder k=new StringBuilder(s1);
+        k.append(s2);
+        System.out.print(k);
+    }
+}
+
+O/P:
+hi
+guys
+higuys
+________________________________________________________________
+13.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int st=sc.nextInt();
+        int e=sc.nextInt();
+        StringBuilder k=new StringBuilder(s);
+        k.delete(st,e);
+        System.out.print(k);
+    }
+}
+
+O/P:
+poojaXXhemachandra
+6
+10
+poojaXachandra
+________________________________________________________________
+14.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        int e=sc.nextInt();
+        StringBuilder k=new StringBuilder(s);
+        k.deleteCharAt(e);
+        System.out.print(k);
+    }
+}
+
+O/P:
+pooja
+0
+ooja
