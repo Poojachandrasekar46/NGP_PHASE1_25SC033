@@ -1,1 +1,127 @@
-GET THE INPUT DTRING FROM THE USER
+1. GET THE INPUT DTRING FROM THE USER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        System.out.println("The given string: "+s);
+        
+    }
+}
+
+O/P:
+hemachandhra
+The given string: hemachandra
+_________________________________________________________________
+2. COUNT THE NUMBER OF VOWEL AND CONSONANTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        System.out.println("The given string: "+s);
+        int vc=0;
+        int cc=0;
+        for(char ch:s.toCharArray())
+        {
+        if((ch=='a')||(ch=='e')||(ch=='i')||(ch=='o')||(ch=='u')||(ch=='A')||(ch=='E')||(ch=='I')||(ch=='O')||(ch=='U'))
+        vc++;
+        else
+        cc++;
+        }
+        System.out.println("No.of.vowels: "+vc);
+        System.out.println("No.of.consonants: "+cc);
+    }
+}
+
+O/P:
+all elephants are strong
+The given string: all elephants are strong
+No.of.vowels: 7
+No.of.consonants: 17
+_________________________________________________________________
+3. CHANGE THE STRING INTO UPPERCASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+        ch=(char)(ch+32);
+        System.out.print(ch);
+        }
+    }
+}
+
+O/P:
+APPLE
+apple
+________________________________________________________________
+4. COUNT THE NUMBER OF WORDS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int wc=0;
+        for(char ch:s.toCharArray())
+        {
+        if(ch== ' ')
+        wc++;
+        }
+        System.out.println("No.of.words: "+(wc+1));
+    }
+}
+
+O/P:
+elephants are strongst animal
+No.of.words: 4
+________________________________________________________________
+5. CONVERT THE STRING INTO ITS OPPOSITE CASE
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        int wc=0;
+        for(char ch:s.toCharArray())
+        {
+        if(ch>='A' && ch<='Z')
+        System.out.print((char)(ch+32));
+        
+        else if(ch>='a' && ch<='z')
+        System.out.print((char)(ch-32));
+        
+        else
+        System.out.println(ch);
+        }
+        
+    }
+}
+
+O/P:
+AAAAAcccccccBBBBBBB
+aaaaaCCCCCCCbbbbbbb
+_________________________________________________________________
+6. REVERSE THE STRING
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        String s=sc.nextLine();
+        String rev = " ";
+        for(char ch:s.toCharArray())
+        {
+            rev=ch+rev;
+        }
+        System.out.println(rev);
+    }
+}
+
+O/P:
+TOPIC
+CIPOT 
+_________________________________________________________________
+7.
+
