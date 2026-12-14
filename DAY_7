@@ -214,3 +214,26 @@ O/P:
 RACECAR
 It is a palindrome
 _________________________________________________________________
+11.
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        String s=sc.nextLine();
+        String a[]=s.split(" ");
+        String res="";
+        for(String word:a)
+        {
+            String rev="";
+            for(char ch:word.toCharArray())
+            rev=ch+rev;
+            res=res+rev+" ";
+        }
+        System.out.println(res);
+    }
+}
+
+O/P:
+OWL OF WISDOM
+MODSIW FO LOW
+__________________________________________________________________
