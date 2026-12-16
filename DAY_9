@@ -1,1 +1,82 @@
+1.
+import java.util.*;
+class Main {
+	int age;
+	String name;
+	Main(int a,String n) {
+		this.age=a;
+		this.name=n;
+		System.out.println(age+" &&"+name);
+	}
+
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		String n=sc.nextLine();
+		Main s=new Main(a,n);
+
+	}
+}
+
+O/P:
+18 pooja
+18 && pooja
+_____________________________________________________________
+2. COPY CONSTRUCTOR
+import java.util.*;
+class Main {
+	int age;
+	String name;
+	Main(int a,String n) {
+		this.age=a;
+		this.name=n;
+	}
+	Main(Main s){
+	    s.age=25;
+	    s.name="dialga";
+	}
+	void display(){
+	     System.out.println(age+" "+name);
+	}
+	
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int a=sc.nextInt();
+		String n=sc.nextLine();
+		Main s=new Main(a,n);
+		Main as=new Main(s);
+	
+	    s.display();
+	}
+}
+
+O/P:
+18 pooja
+25 dialga
+_____________________________________________________________________________________
+3. AREA OF A RECTANGLE
+import java.util.*;
+class Main {
+	int length;
+	int breadth;
+	Main(int l,int b) {
+		this.length=l;
+		this.breadth=b;
+	}
+	void display(){
+	    System.out.println("AREA OF A RECTANGLE:"+(length*breadth));
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int l=sc.nextInt();
+		int b=sc.nextInt();
+		Main s=new Main(l,b);
+       s.display();
+	}
+}
+
+O/P:
+10 5
+AREA OF A RECTANGLE:50
+____________________________________________________________________________
 
