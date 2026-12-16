@@ -8,13 +8,11 @@ class Main {
 		this.name=n;
 		System.out.println(age+" &&"+name);
 	}
-
 	public static void main (String[] args) {
 		Scanner sc=new Scanner(System.in);
 		int a=sc.nextInt();
 		String n=sc.nextLine();
 		Main s=new Main(a,n);
-
 	}
 }
 
@@ -38,14 +36,12 @@ class Main {
 	void display(){
 	     System.out.println(age+" "+name);
 	}
-	
 	public static void main (String[] args) {
 		Scanner sc=new Scanner(System.in);
 		int a=sc.nextInt();
 		String n=sc.nextLine();
 		Main s=new Main(a,n);
 		Main as=new Main(s);
-	
 	    s.display();
 	}
 }
@@ -79,4 +75,34 @@ O/P:
 10 5
 AREA OF A RECTANGLE:50
 ____________________________________________________________________________
+4. SIMPLE INTEREST
+import java.util.*;
+class Main {
+	int pamt;
+	int years;
+	int rate;
+	Main(int p,int n,int r) {
+		this.pamt=p;
+		this.years=n;
+		this.rate=r;
+	}
+	void display(){
+	    System.out.println("SIMPLE INTEREST:"+((pamt*years*rate)/100));
+	}
+	public static void main (String[] args) {
+		Scanner sc=new Scanner(System.in);
+		int p=sc.nextInt();
+		int n=sc.nextInt();
+		int r=sc.nextInt();
+		Main s=new Main(p,n,r);
+       s.display();
+	}
+}
+
+O/P:
+1000
+5
+100
+SIMPLE INTEREST:5000
+_____________________________________________________________________________________
 
