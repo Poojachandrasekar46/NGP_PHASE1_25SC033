@@ -202,6 +202,35 @@ _Son properties_
 *Gold
 *Silver
 ___________________________________________________________________________
+5. FINAL CLASS
+final class Gparent
+{
+    void display1()
+    {
+        System.out.println("base class");
+    }
+}
+class Father extends Gparent
+{
+    void display2()
+    {
+        System.out.println("sub class");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+     Father f=new Father();
+     f.display2();
+     f.display1();
+    }
+}
 
+O/P:
+Main.java:8: error: cannot inherit from final Gparent
+class Father extends Gparent
+                     ^
+1 error
+______________________________________________________________________________
+6. 
 
 
