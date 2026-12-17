@@ -1,1 +1,207 @@
+1. SINGLE INHERITANCE
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father  extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main
+{
+    public static void main (String[] args)
+    {
+        Father f=new Father();
+        System.out.println("Father properties" );
+        f.gen2();
+        f.gen1();
+        Grandfather g=new Grandfather();
+        System.out.println("Grandfather properties");
+        g.gen1();
+    }
+}
+
+O/P:
+Father properties
+Gold
+Silver
+Grandfather properties
+Silver
+_______________________________________________________________________________
+2. MULTILEVEL INHERITANCE
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father  extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father
+{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main
+{
+    public static void main (String[] args)
+    {
+        Son s=new Son();
+        System.out.println("Son properties" );
+        s.gen3();
+        s.gen2();
+        Father f=new Father();
+        System.out.println("Father properties" );
+        f.gen2();
+        f.gen1();
+        Grandfather g=new Grandfather();
+        System.out.println("Grandfather properties");
+        g.gen1();
+    }
+}
+
+O/P:
+Son properties
+Diamond
+Gold
+Father properties
+Gold
+Silver
+Grandfather properties
+Silver
+____________________________________________________________________________
+3. HIERARCHICAL INHERITANCE
+class Father
+{
+    void gen1()
+    {
+        System.out.println("I'm the father");
+    }
+}
+class Son extends Father
+{
+    void gen2()
+    {
+        System.out.println("I'm the son");
+    }
+}
+class Daughter extends Father
+{
+    void gen3()
+    {
+        System.out.println("I'm the daughter");
+    }
+}
+class Main
+{
+    public static void main (String[] args)
+    {
+        Son s=new Son();
+        System.out.println("___Son properties____" );
+        s.gen2();
+        s.gen1();
+        Daughter d=new Daughter();
+        System.out.println("___Daughter properties___" );
+        d.gen3();
+        d.gen1();
+        Father g=new Father();
+        System.out.println("___Father properties___");
+        g.gen1();
+    }
+}
+
+O/P:
+___Son properties____
+I'm the son
+I'm the father
+___Daughter properties___
+I'm the daughter
+I'm the father
+___Father properties___
+I'm the father
+__________________________________________________________________________________
+4. HYBRID INHERITANCE
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("*Silver");
+    }
+}
+class Father  extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("*Gold");
+    }
+}
+class Son extends Father
+{
+    void gen3()
+    {
+        System.out.println("*Diamond");
+    }
+}
+class Mother extends Father
+{
+    void gen4()
+    {
+        System.out.println("*Cash");
+    }
+}
+class Main
+{
+    public static void main (String[] args)
+    {
+        Grandfather g=new Grandfather();
+        System.out.println("_Grandfather properties_");
+        g.gen1();
+        Father f=new Father();
+        System.out.println("_Father properties_" );
+        f.gen2();
+        f.gen1();
+        Mother m=new Mother();
+        System.out.println("_Mother properties_" );
+        m.gen2();
+        m.gen1();
+        m.gen4();
+        Son s=new Son();
+        System.out.println("_Son properties_" );
+        s.gen3();
+        s.gen2();
+        s.gen1();
+    }
+}
+
+O/P:
+_Grandfather properties_
+*Silver
+_Father properties_
+*Gold
+*Silver
+_Mother properties_
+*Gold
+*Silver
+*Cash
+_Son properties_
+*Diamond
+*Gold
+*Silver
+___________________________________________________________________________
+
+
 
