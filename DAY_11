@@ -1,1 +1,86 @@
+1. DIFFERENT PARAMATERS
+import java.util.*;
+class Main
+{
+	void add(int a,int b) {
+		System.out.println(a+b);
+	}
+	void add(int a,int b,int c) {
+		System.out.println(a+b+c);
+	}
+public static void main (String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int a=sc.nextInt();
+	int b=sc.nextInt();
+	int c=sc.nextInt();
+	Main obj=new Main();
+	obj.add(a,b);
+	obj.add(a,b,c);
+}
+}
+
+O/P:
+12 12 12
+24
+36
+______________________________________________________________
+2. DIFFERENT TYPES OF PARAMATERS
+import java.util.*;
+class Main
+{
+	void add(int a,float b) {
+		System.out.println("Integer "+a+" and "+"Floating "+b);
+	}
+	void add(double d,char c) {
+		System.out.println("Double "+d+" and "+"Character "+c);
+	}
+public static void main (String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int a=sc.nextInt();
+	float b=sc.nextFloat();
+	double d=sc.nextDouble();
+	char c=sc.next().charAt(0);
+	Main obj=new Main();
+	obj.add(a,b);
+	obj.add(d,c);
+}
+}
+
+O/P:
+45
+34
+23
+u
+Integer 45 and Floating 34.0
+Double 23.0 and Character u
+__________________________________________________________
+3. DIFFERENT PARAMETERS SWAPPED AT DIFFERENT METHODS
+import java.util.*;
+class Main
+{
+  void add(int a,char b){
+      System.out.print("Character "+b+" ");
+      System.out.println("Integer "+a);
+  }
+  void add(char b,int a){
+       System.out.print("Integer "+a+" ");
+       System.out.println("Character "+b);
+  }
+
+public static void main (String[] args) {
+	Scanner sc=new Scanner(System.in);
+	int a=sc.nextInt();
+	char b=sc.next().charAt(0);
+	Main obj=new Main();
+	obj.add(a,b);
+	obj.add(b,a);
+}
+}
+
+O/P:
+33
+B
+Character B Integer 33
+Integer 33 Character B
+_____________________________________________________________
 
