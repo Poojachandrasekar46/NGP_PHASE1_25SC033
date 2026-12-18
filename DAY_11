@@ -83,4 +83,133 @@ B
 Character B Integer 33
 Integer 33 Character B
 _____________________________________________________________
+4. STUDENTS DETAILS
+import java.util.*;
+class Student
+{
+    String name;
+    int regno;
+    Student(String name,int reg)
+    {
+        this.name=name;
+        this.regno=reg;
+    }
+    int CalculateTotal(int a,int b)
+    {
+        return a+b;
+    }
+    int CalculateTotal(int a,int b,int c)
+    {
+         return a+b+c;
+    }
+    int CalculateTotal(int a,int b,int c,int d)
+    {
+       return a+b+c+d;
+    }
+    void display(int total)
+    {
+        System.out.println("_________Student Details___________");
+         System.out.println("Name of the student: "+name);
+          System.out.println("Register Number of the student: "+regno);
+           System.out.println("Total Marks: "+total);
+    }
+public static void main (String[] args) {
+	Scanner sc=new Scanner(System.in);
+
+	System.out.print("Student Name: ");
+		String name=sc.nextLine();
+
+	System.out.print("Register Number: ");
+		int reg=sc.nextInt();
+	Student obj=new Student(name,reg);
+System.out.print("Enter number of subjects: ");
+int n=sc.nextInt();
+int total=0;
+int a,b,c,d;
+switch(n){
+    case 2:
+        System.out.println("Enter Mark 1: ");
+         a=sc.nextInt();
+        System.out.println("Enter Mark 2: ");
+         b=sc.nextInt();
+        total=obj.CalculateTotal(a,b);
+        break;
+    case 3:
+        System.out.println("Enter Mark 1: ");
+         a=sc.nextInt();
+        System.out.println("Enter Mark 2: ");
+         b=sc.nextInt();
+        System.out.println("Enter Mark 3: ");
+         c=sc.nextInt();
+        total=obj.CalculateTotal(a,b,c);
+        break;
+    case 4:
+        System.out.println("Enter Mark 1: ");
+         a=sc.nextInt();
+        System.out.println("Enter Mark 2: ");
+         b=sc.nextInt();
+        System.out.println("Enter Mark 3: ");
+         c=sc.nextInt();
+        System.out.println("Enter Mark 4: ");
+         d=sc.nextInt();
+        total=obj.CalculateTotal(a,b,c,d);
+        break;
+    default:
+        System.out.println("Invalid Choice");
+        break;
+    }
+    obj.display(total);
+}
+}
+
+O/P:
+Student Name: pooja
+Register Number: 897
+Enter number of subjects: 4
+Enter Mark 1: 
+98
+Enter Mark 2: 
+76
+Enter Mark 3: 
+87
+Enter Mark 4: 
+65
+_________Student Details___________
+Name of the student: pooja
+Register Number of the student: 897
+Total Marks: 326
+_____________________________________________________________
+5. OVERRIDDING
+class payment
+{
+	void pay() {
+		System.out.println("payment should be processed be processed by Bank ");
+	}
+}
+class gpay extends payment
+{
+	void pay() {
+		System.out.println("Pin is required");
+	}
+}
+class creditcard extends payment
+{
+	void pay() {
+		System.out.println("Number & expiry date is required");
+	}
+}
+public class Main
+{
+public static void main (String[] args) {
+    payment  g=new gpay();
+    g.pay();
+    payment c=new creditcard();
+    c.pay();
+}
+}
+
+O/P:
+Pin is required
+Number & expiry date is required
+__________________________________________________________________
 
