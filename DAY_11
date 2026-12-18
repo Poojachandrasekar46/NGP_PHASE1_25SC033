@@ -212,4 +212,80 @@ O/P:
 Pin is required
 Number & expiry date is required
 __________________________________________________________________
+6. OVERRIDDING OF SHAPES OF A AREA
+import java.util.*;
+class Shape{
+    Shape(){
+      System.out.println("Shapes are calculated: ");
+    }
+    void calculateArea(){
+        System.out.println("Area of the shapes: ");
+    }
+}
+class circle extends Shape{
+    double radius;
+    circle(double r){
+       this.radius=r;
+    }
+    void calculateArea(){
+        double area=(3.14*radius*radius);
+        System.out.println("Area of a circle: "+area);
+    }
+}
+class rectangle extends Shape{
+    double length;
+    double breadth;
+    double height;
+    rectangle(double l,double b,double h){
+       this.length=l;
+       this.breadth=b;
+       this.height=h;
+    }
+    void calculateArea(){
+       double area=length*breadth*height;
+       System.out.println("Area of a rectangle: "+area);
+    }
+}
+class triangle extends Shape{
+    double base,height;
+    triangle(double b,double h){
+       this.base=b;
+       this.height=h;
+    }
+    void calculateArea(){
+        double area=0.5*base*height;
+        System.out.println("Area of a triangle: "+area);
+    }
+}
+public class Main{
+    public static void main (String[] args) {
+    Scanner sc=new Scanner(System.in);
+    System.out.print("Radius of a circle: ");
+    double r=sc.nextDouble();
+    System.out.print("Length of a rectangle: ");
+    double l=sc.nextDouble();
+    System.out.print("Breadth of a rectangle and triangle: ");
+    double b=sc.nextDouble();
+    System.out.print("Height of a rectangle and triangle: ");
+    double h=sc.nextDouble();
+    Shape cs=new circle(r);
+    cs.calculateArea();
+    Shape rs=new rectangle(l,b,h);
+    rs.calculateArea();
+    Shape ts=new triangle(b,h);
+    ts.calculateArea();    
+   }
+}
 
+O/P:
+Radius of a circle: 7
+Length of a rectangle: 9
+Breadth of a rectangle and triangle: 4
+Height of a rectangle and triangle: 2
+Shapes are calculated: 
+Area of a circle: 153.86
+Shapes are calculated: 
+Area of a rectangle: 72.0
+Shapes are calculated: 
+Area of a triangle: 4.0
+_____________________________________________________________________
