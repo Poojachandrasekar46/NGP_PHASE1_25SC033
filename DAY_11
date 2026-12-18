@@ -322,3 +322,32 @@ O/P:
 car starts by using key
 Bike starts by using selfstart
 ____________________________________________________________________________
+8. TWO INTERFACES WHICH IS INHERITED BY A SUB CLASS
+interface camera
+{
+    void photo();
+}
+interface music
+{
+    void playsongs();
+}
+class vivo implements camera,music{
+    public void photo(){
+      System.out.println("clarity is good");
+    }
+    public void playsongs(){
+        System.out.println("Sound is clear withou noise");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        vivo obj=new vivo();
+        obj.photo();
+        obj.playsongs();
+    }
+}
+
+O/P:
+clarity is good
+Sound is clear withou noise
+_____________________________________________________________________________
