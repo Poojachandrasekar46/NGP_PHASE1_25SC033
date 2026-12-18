@@ -288,3 +288,37 @@ Area of a rectangle: 72.0
 Shapes are calculated: 
 Area of a triangle: 4.0
 _____________________________________________________________________
+7. ABSTRACT CLASS PROGRAM
+import java.util.*;
+abstract class Vehicles{
+    abstract void start();
+}
+class Car extends Vehicles{
+    void start()
+    {
+        System.out.println("car starts by using key");
+       
+    }
+}
+class Bike extends Vehicles{
+    void start()
+    {
+        System.out.println("Bike starts by using selfstart");
+       
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Car obj1=new Car();
+        obj1.start();
+        Bike obj2=new Bike();
+        obj2.start();
+        //Vehicle obj3=new Vehicle();
+        //obj3.start();
+    }
+}
+
+O/P:
+car starts by using key
+Bike starts by using selfstart
+____________________________________________________________________________
