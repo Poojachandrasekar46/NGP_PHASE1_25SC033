@@ -1,4 +1,4 @@
-1. ArrayList
+1. ARRAYLIST
 import java.util.*;
 class Main{
     public static void main (String[] args) {
@@ -112,3 +112,190 @@ O/P:
 [12, 23, 97, 34, 45, 56, 67, 78, 89, 90, 1]
 [12, 23, 97, 25, 45, 56, 67, 78, 89, 90, 1]
 ________________________________________________________
+6. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+         System.out.println(obj.size());
+         System.out.println(obj.isEmpty());
+         System.out.println(obj.contains(23));
+    }
+}
+
+O/P:
+3
+12 234  54
+[12, 23, 54]
+3
+false
+true
+_________________________________________________________
+1. add()
+Used to add elements to the LinkedList.
+obj.add(10);
+obj.add(20);
+Output
+[10, 20]
+_____________________
+2. addFirst()
+Adds element at the beginning.
+obj.addFirst(5);
+Output
+[5, 10, 20]
+_____________________
+3. addLast()
+Adds element at the end.
+obj.addLast(30);
+Output
+[5, 10, 20, 30]
+_____________________
+4. get()
+Access a specific index element.
+obj.get(1);
+Output
+10
+_____________________
+5. getFirst()
+Returns the first element.
+obj.getFirst();
+Output
+5
+______________________
+6. getLast()
+Returns the last element.
+obj.getLast();
+Output
+30
+______________________
+7. set()
+Used to update/replace an element.
+obj.set(1, 100);
+Output
+[5, 100, 20, 30]
+_______________________
+8. remove()
+Removes element using index.
+obj.remove(2);
+Output
+[5, 100, 30]
+_______________________
+9. removeFirst()
+Removes the first element.
+obj.removeFirst();
+Output
+[100, 30]
+_______________________
+10. removeLast()
+Removes the last element.
+obj.removeLast();
+Output
+[100]
+_______________________
+11. contains()
+Checks whether element exists or not.
+obj.contains(100);
+Output
+true
+_______________________
+12. size()
+Returns total number of elements.
+obj.size();
+Output
+1
+_______________________
+13. clear()
+Removes all elements from the LinkedList.
+obj.clear();
+_______________________
+14. isEmpty()
+Checks whether list is empty.
+obj.isEmpty();
+____________________________________________________________________
+7. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+       LinkedList a=new LinkedList();
+       a.add(1);
+       a.add(2);
+       a.add(3);
+       System.out.println("___Elements are displayed___");
+       a.addFirst(10);
+       System.out.println("Insert one element front "+a);
+       a.addLast(10);
+       System.out.println("Insert one element at last "+a);
+       a.addFirst(0);
+       System.out.println("Insert one element front "+a);
+       a.addLast(0);
+       System.out.println("Insert one element at last "+a);
+       a.remove(4);
+       System.out.println("Remove a element at specific index "+a);
+       a.removeFirst();
+       System.out.println("Remove at front "+a);
+       a.removeLast();
+       System.out.println("Remove at last "+a);
+       a.get(2);
+       System.out.println("Display the element at specific index "+a);
+       System.out.println(a.size());
+       System.out.println(a.isEmpty());
+       a.clear();
+       System.out.println(a.isEmpty());
+    }
+}
+
+O/P:
+___Elements are displayed___
+Insert one element front [10, 1, 2, 3]
+Insert one element at last [10, 1, 2, 3, 10]
+Insert one element front [0, 10, 1, 2, 3, 10]
+Insert one element at last [0, 10, 1, 2, 3, 10, 0]
+Remove a element at specific index [0, 10, 1, 2, 10, 0]
+Remove at front [10, 1, 2, 10, 0]
+Remove at last [10, 1, 2, 10]
+Display the element at specific index [10, 1, 2, 10]
+4
+false
+true
+________________________________________________________________________
+8. STUDENTS MARK MANAGEMENT
+import java.util.*;
+class Student {
+    public static void main (String[] args) {
+       ArrayList<Integer> a=new ArrayList<Integer>();
+       Scanner sc=new Scanner(System.in);
+       int total=0;
+       int n=sc.nextInt();
+       System.out.println("Enter "+n+" Subject Marks");
+       for(int i=0;i<n;i++){
+       a.add(sc.nextInt());
+       }
+       System.out.println("The entered marks are: ");
+       for(int marks:a){
+           System.out.println(marks+" ");
+           total+=marks;
+       }
+       System.out.println("Total Marks: "+total);
+       System.out.println("Average Marks: "+(total/n));
+    }
+}
+
+O/P:
+5
+Enter 5 Subject Marks
+80 90 75 60 85
+The entered marks are: 
+80 
+90 
+75 
+60 
+85 
+Total Marks: 390
+Average Marks: 78
+______________________________________________________________
+
