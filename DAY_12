@@ -1,1 +1,114 @@
+1. ArrayList
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        obj.add(10);
+        obj.add(20);
+        obj.add("witch");
+        obj.add(54.67);
+        System.out.println(obj);
+        System.out.println(obj);
+    }
+}
 
+O/P:
+[10, 20, witch, 54.67]
+[10, 20, witch, 54.67]
+______________________________________________________
+2. ONLY INTEGER ACCEPTS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        obj.add(74);
+        System.out.println(obj);
+    }
+}
+
+O/P:
+[10, 20, 74]
+______________________________________________________
+3. IF GIVING OTHER THAN INTEGER
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList<Integer> obj=new ArrayList<Integer>();
+        obj.add(10);
+        obj.add("HELLO");
+        obj.add(7.4);
+        System.out.println(obj);
+    }
+}
+
+O/P:
+Main.java:6: error: incompatible types: String cannot be converted to Integer
+        obj.add("HELLO");
+                ^
+Main.java:7: error: incompatible types: double cannot be converted to Integer
+        obj.add(7.4);
+                ^
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+2 errors
+______________________________________________________
+4. GET FROM THE USER - INSERT AN ELEMENT - PRINT THE ELEMENT FORM THE SPECIFI INDEX
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,5);
+        System.out.println(obj);
+        System.out.println(obj.get(2));
+    }
+}
+
+O/P:
+5
+78
+90
+89
+45
+12
+[78, 90, 89, 45, 12]
+[78, 5, 90, 89, 45, 12]
+90
+________________________________________________________
+5. 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,56);
+        System.out.println(obj);
+        System.out.println(obj.get(2));
+        obj.add(3,97);
+        System.out.println(obj);
+        obj.remove(1);
+        System.out.println(obj);
+        obj.set(3,25);
+         System.out.println(obj);
+    }
+}
+
+O/P:
+10
+12 23 34 45 56 67 78 89 90 001
+[12, 23, 34, 45, 56, 67, 78, 89, 90, 1]
+[12, 56, 23, 34, 45, 56, 67, 78, 89, 90, 1]
+23
+[12, 56, 23, 97, 34, 45, 56, 67, 78, 89, 90, 1]
+[12, 23, 97, 34, 45, 56, 67, 78, 89, 90, 1]
+[12, 23, 97, 25, 45, 56, 67, 78, 89, 90, 1]
+________________________________________________________
