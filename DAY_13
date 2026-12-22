@@ -1,1 +1,97 @@
+1. HASHSET
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet obj=new HashSet();
+        obj.add(100);
+        obj.add(20);
+        obj.add(30);
+        obj.add(40);
+        obj.add(40);
+        System.out.println(obj);
+    }
+}
 
+O/P:
+[100, 20, 40, 30]
+____________________________________________________
+2. LINKED HASHSET
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedHashSet obj=new LinkedHashSet();
+        obj.add(100);
+        obj.add(20);
+        obj.add(30);
+        obj.add(40);
+        obj.add(40);
+        System.out.println(obj);
+    }
+}
+
+O/P:
+_____________________________________________________
+3. TREESET
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        TreeSet obj=new TreeSet();
+        obj.add(100);
+        obj.add(20);
+        obj.add(30);
+        obj.add(40);
+        obj.add(40);
+        System.out.println(obj);
+    }
+}
+
+O/P:
+[20, 30, 40, 100]
+_____________________________________________________
+4. ALL HASHSET METHODS
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        HashSet<Integer> h=new HashSet<Integer>();
+        HashSet<Integer> hs=new HashSet<Integer>();
+           Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        for(int i=0;i<n;i++){
+            h.add(sc.nextInt());
+        }
+        for(int i=0;i<n;i++){
+            hs.add(sc.nextInt());
+        }
+        System.out.println(h);
+        System.out.println(hs);
+        h.remove(20);
+        System.out.println(h);
+        System.out.println(hs);
+        System.out.println(h.contains(10));
+        System.out.println(h.size());
+        System.out.println(h.isEmpty());
+        h.addAll(hs);
+        System.out.println(h);
+        h.removeAll(hs);
+        System.out.println(h);
+        h.retainAll(hs);
+        System.out.println(h);
+    }
+}
+
+O/P:
+3
+45 678 78
+3
+67 87 98
+[678, 45, 78]
+[3, 67, 87]
+[678, 45, 78]
+[3, 67, 87]
+false
+3
+false
+[3, 67, 678, 87, 45, 78]
+[678, 45, 78]
+[]
+________________________________________________________
