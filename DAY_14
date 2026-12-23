@@ -1,0 +1,59 @@
+1. RECURSION (HEAD RECURSION)
+ class Main{
+    static void display(int n)
+    {
+        if(n>0){
+        display(n-1);
+        System.out.print(n+" ");
+        }
+    }
+    public static void main (String[] args) {
+        int n=3;
+        display(n);
+    }
+}
+
+O/P:
+1 2 3 
+______________________________________________
+2. TAIL RECURSION
+class Main{
+    static void display(int n)
+    {
+        if(n>0){
+        System.out.print(n+" ");
+        display(n-1);
+        }
+    }
+    public static void main (String[] args) {
+        int n=3;
+        display(n);
+    }
+}
+
+O/P:
+3 2 1
+______________________________________________
+3. SUM OF 'N' NATURAL NUMBERS
+import java.util.*;
+class Main{
+    static int sum(int n)
+    {
+        if(n==0)
+        return 0;
+        int res=sum(n-1);
+        return n+res;
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+             int ans=sum(n);
+             System.out.println("sum of n natural numbers: "+ans);
+    }
+}
+
+O/P:
+10
+sum of n natural numbers: 55
+______________________________________________
+
