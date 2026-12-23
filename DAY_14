@@ -56,4 +56,48 @@ O/P:
 10
 sum of n natural numbers: 55
 ______________________________________________
+4. FACTORIAL OF A NUMBER
+import java.util.*;
+class Main{
+    static int fact(int n)
+    {
+        if(n==0||n==1)
+        return 1;
+        return n*fact(n-1);
+    }
+    public static void main (String[] args) {
+        Scanner obj=new Scanner(System.in);
+        int n=obj.nextInt();
+             int ans=fact(n);
+             System.out.println("Factorial of n natural numbers: "+ans);
+    }
+}
 
+O/P:
+5
+Factorial of n natural numbers: 120
+______________________________________________
+5. PRODUCT OF DIGIT
+import java.util.*;
+class Main{
+    static int d,pro=1;
+    static int display(int n){
+      while(n!=0){
+      d=n%10;
+      pro=pro*d;
+      n=n/10;
+    }
+    return pro;
+      
+    }
+    public static void main (String[] args) {
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        System.out.println(display(n));
+    }
+}
+
+O/P:
+1234
+24
+______________________________________________
