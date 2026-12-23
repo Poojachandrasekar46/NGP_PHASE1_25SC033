@@ -101,3 +101,24 @@ O/P:
 1234
 24
 ______________________________________________
+6. POWERS OF A NUMBER
+import java.util.*;
+class Main{
+    static int power(int b,int p){
+     if(p==0)
+     return 1;
+     return b*power(b,p-1);
+    }
+    public static void main (String[] args) {
+     Scanner sc=new Scanner(System.in);
+     int b=sc.nextInt();
+     int p=sc.nextInt();
+     System.out.println(power(b,p));
+    }
+}
+
+O/P:
+5 2
+25
+_____________________________________________
+7. 
