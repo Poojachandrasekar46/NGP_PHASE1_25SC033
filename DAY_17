@@ -386,3 +386,89 @@ O/P:
 2 
 3 
 _________________________________________________________
+7. CIRCULAR SINGLY INSERTION AT FRONT
+
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        data = d;
+        next = null;
+    }
+}
+
+class Main {
+    Node head, tail;
+
+    // Insertion at end
+    void insert(int d) {
+        Node n = new Node(d);
+
+        if (head == null) {
+            head = tail = n;
+            tail.next = head;
+        } else {
+            tail.next = n;
+            tail = n;
+            tail.next = head;
+        }
+    }
+
+    // Insertion at front
+    void insertFront(int position,int value) {
+        Node n = new Node( value);
+
+        if (head == null) {
+            head = tail = n;
+            tail.next = head;
+        } else {
+            n.next = head;
+            head = n;
+            tail.next = head;
+        }
+    }
+
+    // Display
+    void display() {
+        if (head == null) {
+            System.out.println("Linked List is empty");
+            return;
+        }
+
+        Node temp = head;
+
+        do {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        } while (temp != head);
+
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Main m = new Main();
+
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            int d = sc.nextInt();
+            m.insert(d);
+        }
+        int position = sc.nextInt();
+         int value = sc.nextInt();
+        m.insertFront( position,value);
+
+        m.display();
+    }
+}
+
+O/P:
+3
+1 2 3
+1 25
+25 1 2 3 
+_______________________________________________
